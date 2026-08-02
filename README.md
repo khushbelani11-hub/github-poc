@@ -1,3 +1,3 @@
 # github-poc
-learning github
+learning git
 i am best, hello, 1234
